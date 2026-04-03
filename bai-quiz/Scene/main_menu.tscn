@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://xq6mpq3p7j4w"]
+
+[ext_resource type="Script" uid="uid://qtvqya0qswlr" path="res://Scene/main_menu.gd" id="1_87ipw"]
+[ext_resource type="Texture2D" uid="uid://cchxpsbt1ek6x" path="res://flappy-bird-assets-master/sprites/background-day.png" id="1_ftydy"]
+
+[node name="Main Menu" type="Node2D" unique_id=2064786789]
+script = ExtResource("1_87ipw")
+
+[node name="Button_Manager" type="Control" parent="." unique_id=431060721]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BackgroundDay" type="Sprite2D" parent="Button_Manager" unique_id=1800696668]
+position = Vector2(160.49998, 320.5)
+scale = Vector2(1.1006944, 1.248047)
+texture = ExtResource("1_ftydy")
+
+[node name="Camera2D" type="Camera2D" parent="Button_Manager/BackgroundDay" unique_id=2013501291]
+position = Vector2(-1, 0)
+
+[node name="Start_Button" type="Button" parent="Button_Manager" unique_id=351586565]
+layout_mode = 0
+offset_left = 116.0
+offset_top = 230.0
+offset_right = 204.0
+offset_bottom = 275.0
+text = "Start"
+
+[node name="Insert_Questions_Button" type="Button" parent="Button_Manager" unique_id=1491161461]
+layout_mode = 0
+offset_left = 117.0
+offset_top = 283.0
+offset_right = 204.0
+offset_bottom = 337.0
+text = "Insert
+Questions"
+
+[node name="View_Questions_Button" type="Button" parent="Button_Manager" unique_id=1918942693]
+layout_mode = 0
+offset_left = 117.0
+offset_top = 347.0
+offset_right = 204.0
+offset_bottom = 401.0
+text = "View
+Questions"
+
+[node name="FileDialog" type="FileDialog" parent="Button_Manager" unique_id=1044530895]
+oversampling_override = 1.0
+title = "Open a File"
+file_mode = 0
+use_native_dialog = true
+
+[node name="Label" type="Label" parent="." unique_id=232706460]
+offset_left = 94.0
+offset_top = 193.0
+offset_right = 230.0
+offset_bottom = 216.0
+text = "No file is selected"
+
+[connection signal="pressed" from="Button_Manager/Insert_Questions_Button" to="." method="_on_insert_questions_button_pressed"]

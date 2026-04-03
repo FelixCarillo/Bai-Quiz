@@ -1,0 +1,18 @@
+[
+  {
+    "type": "true_false",
+    "question": "The sky is blue.",
+    "answer": true
+  },
+  {
+    "type": "multiple_choice",
+    "question": "What is the capital of France?",
+    "options": ["Berlin", "Madrid", "Paris", "Lisbon"],
+    "answer": 2
+  },
+  {
+    "type": "type_in",
+    "question": "What is the chemical symbol for Gold?",
+    "answer": "Au"
+  }
+]
