@@ -6,22 +6,18 @@ var questions: Array = []
 var file_path: String = ""
 
 var current_question_index = 0
-var user_answer: String = ""
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	setup_file_dialog()
 	file_dialog.file_selected.connect(_on_file_selected)
 
-
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
 
-
 func _on_insert_questions_button_pressed() -> void:
 	file_dialog.show()
-	
 
 func setup_file_dialog():
 	file_dialog.access = FileDialog.ACCESS_FILESYSTEM
@@ -98,7 +94,6 @@ func check_answer(user_answer) -> void:
 		print("Quiz finished!")
 
 func start_quiz() -> void:
-	# Example: print the first question to verify
 	if quiz_data.size() > 0:
 		#var first_question = quiz_data[0]
 		#print("First question: ", first_question["question"])
